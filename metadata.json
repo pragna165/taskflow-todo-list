@@ -1,0 +1,6 @@
+{
+  "name": "TaskFlow — To-Do List Manager",
+  "description": "A clean, beginner-friendly To-Do List Manager built with React and Supabase demonstrating full CRUD operations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
